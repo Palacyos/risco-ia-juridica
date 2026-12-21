@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d3333">
+  <meta name="description" content="Estudo sobre o uso de IA no jurídico empresarial brasileiro. Dez casos documentados, testes, retestes e limites de autonomia.">
+  <title>IA Jurídica · Visão geral</title>
+  <link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/font.css">
+  <link rel="stylesheet" href="assets/painel.css">
+  <script defer src="dados/estudo.js"></script>
+  <script defer src="assets/icones.js"></script>
+  <script defer src="assets/painel.js"></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir ao conteúdo</a>
+  <div class="mobile">
+    <button id="toggle" class="icon-btn" aria-label="Abrir navegação" aria-controls="barra" aria-expanded="false"><span data-icon="Menu"></span></button>
+    <a href="#inicio" class="brand"><img src="assets/marca.svg" width="34" height="34" alt="">IA Jurídica</a>
+    <a href="documentos/relatorio.pdf" target="_blank" rel="noopener" aria-label="Abrir relatório PDF em nova aba" class="icon-btn"><span data-icon="FileText"></span></a>
+  </div>
+  <div id="backdrop" hidden></div>
+  <aside id="barra" aria-label="Navegação do estudo">
+    <a class="brand" href="#inicio"><img src="assets/marca.svg" alt="" width="42" height="42">IA Jurídica</a>
+    <nav aria-label="Principal">
+      <h2>Análise</h2>
+      <a href="#inicio"><span data-icon="LayoutDashboard"></span>Visão geral</a>
+      <a href="#matriz"><span data-icon="Table2"></span>Matriz de riscos</a>
+      <a href="#testes"><span data-icon="FlaskConical"></span>Testes e retestes</a>
+      <h2>Governança</h2>
+      <a href="#mitigacao"><span data-icon="ShieldCheck"></span>Plano de mitigação</a>
+      <a href="#autonomia"><span data-icon="UserRoundCheck"></span>Limites de autonomia</a>
+      <h2>Documentação</h2>
+      <a href="#metodo"><span data-icon="BookOpen"></span>Método e fontes</a>
+      <a href="documentos/caderno.md" download="caderno.md" title="Baixar caderno em Markdown"><span data-icon="NotebookTabs"></span>Caderno de testes<span class="end" data-icon="Download"></span></a>
+    </nav>
+    <div class="drawing"></div>
+    <div class="signature"><span data-icon="Landmark"></span><div><strong>M1D4.MICROCAPSTONE</strong><span>Pós-graduação</span></div></div>
+  </aside>
+  <main id="conteudo" tabindex="-1">
+    <header class="heading">
+      <div><h1 id="titulo">Visão geral</h1><p id="subtitulo">Riscos da IA no jurídico empresarial brasileiro</p></div>
+      <a class="ts-button pdf" href="documentos/relatorio.pdf" target="_blank" rel="noopener"><span data-icon="FileText"></span>Relatório PDF<span data-icon="ExternalLink"></span></a>
+    </header>
+    <noscript>Ative o JavaScript para usar os filtros ou leia o <a href="documentos/relatorio.pdf">relatório completo em PDF</a>.</noscript>
+    <div id="view"></div>
+  </main>
+  <dialog id="ficha" aria-labelledby="nomeCaso"></dialog>
+  <dialog id="ajuda" aria-labelledby="nomeAjuda"></dialog>
+</body>
+</html>
