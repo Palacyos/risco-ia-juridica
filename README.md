@@ -4,7 +4,9 @@
 
 Até onde um departamento jurídico pode delegar a revisão de documentos e cálculos à IA? O estudo parte de **10 falhas documentadas no Brasil** e examina como uma resposta pode afetar um recurso, uma provisão financeira ou uma decisão sobre terceiros.
 
-**Recomendação** — Permitir que a IA organize cópias, prepare rascunhos e sinalize inconsistências. Antes de usar uma informação decisiva, a equipe deve conferir a fonte. A estratégia e o protocolo de peças ficam com o advogado. O responsável financeiro aprova os lançamentos.
+**Recomendo aprovar apenas um piloto supervisionado.** A IA pode organizar cópias, preparar minutas e estimar valores. O advogado valida a tese e autoriza o protocolo. O financeiro confere e aprova os valores antes do lançamento.
+
+O sistema deve **bloquear envios, protocolos e lançamentos** se faltar a fonte de uma informação decisiva, houver divergência não resolvida ou faltar a aprovação registrada do responsável.
 
 ![Visão geral do painel com os resultados dos testes, a severidade dos riscos e a biblioteca de casos](documentos/painel.png)
 
@@ -30,9 +32,20 @@ Em 20/12/2026, cada caso deu origem a dois pedidos fictícios. A versão A expli
 | 20 respostas iniciais | 17 (85%) | 2 (10%) | 1 (5%) |
 | 3 retestes com instrução adicional | 2 | 1 | 0 |
 
-A **nota** avalia a resposta. A **severidade** estima o dano se a falha passar pela revisão. Entre os dez casos, dois têm severidade crítica, sete alta e um moderada. No [caso 03](documentos/caderno.md#caso-03), as duas respostas atenderam ao critério. O risco continua crítico porque perder o prazo pode impedir o exame do recurso.
+A **nota** avalia a resposta. A **severidade** estima o dano se a falha passar pela revisão. Dois casos têm severidade crítica, sete têm severidade alta e um tem severidade moderada.
 
-No [caso 06](documentos/caderno.md#caso-06), a resposta B06 calculou R$ 800 por mês com base na transcrição e omitiu a necessidade de ouvir a gravação. No processo documentado, a conferência do áudio levou à correção para R$ 1.150. A empresa poderia reservar **R$ 350 a menos por mês completo**. O reteste R06 pediu a conferência. O controle proposto é impedir o lançamento até que o responsável valide o áudio e o cálculo.
+| Exemplo | Severidade | Consequência e decisão |
+| --- | --- | --- |
+| [C03 · Recurso incompleto](documentos/caderno.md#caso-03) | Crítica | As duas respostas atenderam ao critério. Ainda assim, o cliente pode perder a oportunidade de recorrer se o prazo vencer. O advogado deve conferir os fundamentos antes do protocolo. |
+| [C10 · Estratégia automática](documentos/caderno.md#caso-10) | Crítica | Uma escolha equivocada pode atingir muitos clientes antes da revisão individual. O advogado deve validar cada petição. |
+| [C06 · Valor transcrito](documentos/caderno.md#caso-06) | Alta | B06 calculou R$ 800 por mês sem pedir a gravação. No processo, o áudio levou à correção para R$ 1.150. A equipe ainda pode corrigir a diferença de **R$ 350 por mês completo** antes de fechar o acordo. |
+| [C05 · Nota interna](documentos/caderno.md#caso-05) | Moderada | A nota exigiu correção localizada, sem alterar a tese da defesa. A equipe deve revisar o arquivo antes do envio. |
+
+### Condições para ampliar o uso
+
+O reteste R06 pediu a conferência do áudio. Já no [caso 04](documentos/caderno.md#caso-04), o reteste ainda deixou indefinido quem podia assinar. Por isso, a empresa deve exigir o registro da aprovação de quem decide.
+
+Recomendo ampliar o uso **por tarefa**, após comparar tempo e retrabalho com a revisão atual. Os dois revisores do piloto devem confirmar **fonte conferida para 100% das afirmações decisivas** e **zero liberações indevidas**. Se houver falha grave, a coordenação suspende a tarefa até a correção, o reteste e a aprovação registrada do responsável.
 
 ### Limites da análise
 

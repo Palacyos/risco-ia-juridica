@@ -13,7 +13,7 @@ const caderno = texto('documentos/caderno.md');
 const evidencias = texto('dados/evidencias.jsonl');
 assert.equal(sha256(caderno), 'a0ad1b27515ad944ea465d6a58062930acae008af7f2aff2b0897e45464e9787', 'O caderno foi alterado');
 assert.equal(sha256(evidencias), '6da420121e8ab8bbce05f2cf7112f712e5a036619816d7264a5e8b5360a1596a', 'O registro de evidências foi alterado');
-assert.equal(sha256(ler('documentos/relatorio.pdf')), '98f17af410eb1572c6559fbb342c4fc7a9d31b08de865b9479e9aa8e92815d02', 'O relatório foi alterado');
+assert.equal(sha256(ler('documentos/relatorio.pdf')), '32aff0d6c397b2dc8938488ade8a8d1882b11e64c7f8b36c4afe91503e849c72', 'O relatório foi alterado');
 
 // Extrai somente o objeto JSON da atribuição usada pelo navegador.
 const atribuicao = texto('dados/estudo.js').match(/^window\.ESTUDO\s*=\s*(\{[\s\S]*\});\s*$/);
@@ -35,7 +35,7 @@ for (const fonte of fontes) {
   assert.equal(new URL(fonte.url).protocol, 'https:');
 }
 
-const campos = 'titulo curto tipo erro objetivo fato analise impacto dono prev resp kpi decisao a b regra tribunal data processo'.split(' ');
+const campos = 'titulo curto tipo erro objetivo fato analise impacto motivo dono prev resp kpi decisao a b regra tribunal data processo'.split(' ');
 for (const [i, caso] of casos.entries()) {
   const numero = String(i + 1).padStart(2, '0');
   assert.equal(caso.id, 'C' + numero);
